@@ -4,7 +4,7 @@ Windows Steam（AppID 613190 / BuildID 2909009）。v33 更新安装器，游戏
 
 ### 下载与使用
 
-Release 附件待上传；发布后从 [GitHub Releases](https://github.com/newbility/Unworthy_CN/releases) 下载 `Unworthy-CN-v33-preview.zip` 和同名 `.sha256`。可用 `Get-FileHash .\Unworthy-CN-v33-preview.zip -Algorithm SHA256` 比对。关闭游戏并确认 Steam 未在更新或验证后，解压运行 `Unworthy-CN.exe`，浏览或粘贴含 `Unworthy.exe` 与 `data.win` 的目录。先检查状态，再安装；已识别的旧补丁可直接升级，无需先卸载。点击「导出兼容报告」可保存检测结果。
+[v33-preview 预发行](https://github.com/newbility/Unworthy_CN/releases/tag/v33-preview)：[下载 ZIP](https://github.com/newbility/Unworthy_CN/releases/download/v33-preview/Unworthy-CN-v33-preview.zip) · [SHA-256 校验文件](https://github.com/newbility/Unworthy_CN/releases/download/v33-preview/Unworthy-CN-v33-preview.zip.sha256)。可用 `Get-FileHash .\Unworthy-CN-v33-preview.zip -Algorithm SHA256` 比对。关闭游戏并确认 Steam 未在更新或验证后，解压运行 `Unworthy-CN.exe`，浏览或粘贴含 `Unworthy.exe` 与 `data.win` 的目录。先检查状态，再安装；已识别的旧补丁可直接升级，无需先卸载。点击「导出兼容报告」可保存检测结果。
 
 | 状态 | 处理 |
 | --- | --- |
